@@ -1,0 +1,38 @@
+# Build outputs
+# IMPORTANT: dist/ is intentionally NOT ignored. The dist/ folder MUST be
+# committed to the repo and present at every git tag, otherwise the JS
+# bridge `registerPlugin()` never executes at runtime and Capacitor.Plugins
+# .BackgroundGeolocation will be undefined even though the native code
+# compiled successfully. (This was the diagnostic-capacitor v1.0.7 lesson.)
+
+# IDEs
+.idea
+.vscode
+.DS_Store
+
+# Node
+node_modules/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Android
+android/.gradle/
+android/build/
+android/.idea/
+android/local.properties
+android/captures/
+android/*.iml
+
+# iOS
+ios/Pods/
+ios/build/
+ios/.build/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/

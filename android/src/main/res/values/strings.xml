@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plugin_bgloc_account_name">BackgroundGeolocation</string>
+    <string name="plugin_bgloc_account_type">backgroundgeolocation.account</string>
+    <string name="plugin_bgloc_content_authority">backgroundgeolocation.provider</string>
+</resources>

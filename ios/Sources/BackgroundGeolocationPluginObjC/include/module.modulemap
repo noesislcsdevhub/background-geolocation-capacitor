@@ -1,0 +1,5 @@
+module BackgroundGeolocationPluginObjC {
+    umbrella header "BackgroundGeolocationPluginObjC.h"
+    export *
+    module * { export * }
+}
